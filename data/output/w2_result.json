@@ -1,4 +1,13 @@
 {
-  "wages": "19",
-  "employer_address": null
+  "wages": null,
+  "federal_income_tax_withheld": null,
+  "social_security_wages": null,
+  "social_security_tax_withheld": null,
+  "employer_ein": null,
+  "medicare_wages": null,
+  "medicare_tax_withheld": null,
+  "employer_name": null,
+  "employer_address": null,
+  "state_wages": null,
+  "state_income_tax": null
 }
